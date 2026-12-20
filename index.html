@@ -187,21 +187,25 @@ const days=[
  {id:"dec23",d:"23",w:"Wed",title:"Arrival",sub:"Land late, straight to the hotel.",stops:[
   ["11:15 PM","Land at LaGuardia","","go"],
   ["~11:45 PM","Hotel shuttle or taxi to the Renaissance, Flushing","The Renaissance shuttle runs from LaGuardia only. Call ahead to confirm it runs around midnight and where it picks up. Otherwise take a taxi from the official line (10–15 minutes). Tell the hotel you'll check in after midnight.","drive"]]},
- {id:"dec24",d:"24",w:"Thu",title:"Christmas Eve: Statue of Liberty, 9/11, Rockefeller Center",sub:"Early start, downtown first, Midtown lights at night.",stops:[
-  ["7:30 AM","Leave the hotel","7 train to Grand Central, then the 4/5 to Bowling Green. Arrive 30–45 minutes early for ferry security.","drive"],
-  ["~9:00 AM","Statue of Liberty + Ellis Island","Earliest ferry from Battery Park, reserved in the CityPASS app. About 4 hours. The islands may close up to 2 hours early today.","pass"],
-  ["~2:00 PM","9/11 Memorial & Museum","15-minute walk from the ferry. Lunch on the way (Stone Street or the Oculus). Check Christmas Eve hours first: if it closes early, see the free outdoor pools today and move the museum to Dec 26 morning.","pass"],
-  ["Evening","Top of the Rock","Evening slot for the city lights.","pass"],
-  ["After","Rockefeller tree, Saks light show, 5th Ave windows","The tree and rink, the Saks Fifth Avenue light show across the street, and the holiday windows. Stores close early today.","free"]]},
- {id:"dec25",d:"25",w:"Fri",title:"Christmas Day: Central Park, Madame Tussauds, Empire State",sub:"Many places are closed, so the day stays in Midtown. Subways run a holiday schedule.",stops:[
+ {id:"dec24",d:"24",w:"Thu",title:"Christmas Eve: rain day, 9/11 Museum + Madame Tussauds",sub:"Forecast: heavy rain and gusty wind all day, so the plan stays indoors.",stops:[
+  ["Morning","Leave the hotel","7 train to Grand Central, then the 4/5 to Fulton St. Umbrellas and waterproof jackets today.","drive"],
+  ["~10:00 AM","9/11 Memorial & Museum","Indoors, about 2–3 hours. Check Christmas Eve hours first. Lunch in the Oculus next door (covered).","pass"],
+  ["Afternoon","Madame Tussauds","Indoors, 60–90 minutes. Go straight in from the subway; save the Times Square walk for Dec 25 evening. Buy timed tickets online ($10 cheaper than at the door).","tix"],
+  ["If time","Grand Central + New York Public Library","Both indoors and free. Only if you need to fill time: they're also on the Dec 27 plan.","free"],
+  ["Evening","Rockefeller tree (only if the rain eases)","Otherwise head back to Flushing early and rest.","free"]],
+  note:"Weather plan (forecast as of Dec 20): heavy rain and gusts up to ~40 mph on Dec 24, so the Statue of Liberty moved to Dec 26 and Top of the Rock to Dec 25. Recheck the forecast on Dec 22–23 and change CityPASS reservations in the app if needed."},
+ {id:"dec25",d:"25",w:"Fri",title:"Christmas Day: Central Park, Top of the Rock, Empire State",sub:"Dry, cold and windy. Many places are closed; subways run a holiday schedule.",stops:[
   ["Morning","Central Park","Enter at 59th St & 5th Ave: Wollman Rink, The Mall, Bethesda Terrace, Bow Bridge. About 2 hours.","free"],
-  ["Afternoon","Madame Tussauds + Times Square","60–90 minutes inside. Buy timed tickets online ahead ($10 cheaper than at the door) and confirm Christmas Day hours.","tix"],
+  ["~3:30 PM","Top of the Rock at sunset","Sunset is about 4:30 PM. Then the Rockefeller tree and rink, the Saks Fifth Avenue light show and the 5th Ave windows.","pass"],
+  ["Evening","Times Square","About a 15-minute walk from Rockefeller Center. Best after dark.","free"],
   ["Night","Empire State Building","Open every day; after 9 PM is usually less crowded. About 1.5 hours.","pass"]],
   note:"Many restaurants close on Christmas: reserve a meal ahead, or eat in Flushing, where most places stay open."},
- {id:"dec26",d:"26",w:"Sat",title:"Brooklyn Bridge, DUMBO, Bronx Zoo Holiday Lights",sub:"Walk into Brooklyn, then up to the Bronx for the lanterns.",stops:[
-  ["Morning","Walk the Brooklyn Bridge + DUMBO","7 train to Grand Central, 4/5/6 to Brooklyn Bridge–City Hall, then walk across (30–40 minutes). In DUMBO: the Manhattan Bridge photo on Washington St, Jane's Carousel, Brooklyn Bridge Park. Lunch there.","free"],
-  ["~2:30 PM","Bronx Zoo Holiday Lights","The 2 train from Clark St goes straight to the Bronx (about 1 hour 15 minutes). Entry from 1 PM. Dress very warmly. About 4 hours.","tix"],
-  ["4:30 PM","Lanterns switch on","Last entry is 8 PM.","tix"]]},
+ {id:"dec26",d:"26",w:"Sat",title:"Statue of Liberty, Brooklyn Bridge, Bronx Zoo Holiday Lights",sub:"Dry, about 48°F. A long all-outdoor day to make the most of the good weather.",stops:[
+  ["7:30 AM","Leave the hotel","7 train to Grand Central, then the 4/5 to Bowling Green. Arrive 30–45 minutes early for ferry security.","drive"],
+  ["~9:00 AM","Statue of Liberty + Ellis Island","Earliest ferry from Battery Park, reserved in the CityPASS app. About 4 hours.","pass"],
+  ["~1:30 PM","Walk the Brooklyn Bridge into DUMBO","4/5/6 to Brooklyn Bridge–City Hall, then walk across (30–40 minutes). Quick lunch and the Manhattan Bridge photo on Washington St. Keep it to about 1.5 hours.","free"],
+  ["~3:45 PM","2 train from Clark St to the Bronx","About 1 hour 15 minutes, straight to the Bronx Zoo.","drive"],
+  ["~5:00 PM","Bronx Zoo Holiday Lights","Lanterns are already on; last entry is 8 PM. Dress very warmly. About 2.5–3 hours.","tix"]]},
  {id:"dec27",d:"27",w:"Sun",title:"Intrepid, Vessel, High Line, SUMMIT, Harbor Lights cruise",sub:"A full west-side day, then an early night before the 4 AM drive.",stops:[
   ["10:00 AM","Intrepid Museum","Pier 86, W 46th St & 12th Ave. Flight deck, Space Shuttle Enterprise, the Concorde, the Growler submarine. 7 train to 34 St–Hudson Yards, then a 15-minute walk. Until about 12:15.","tix"],
   ["12:30 PM","Vessel at Hudson Yards","About $14, timed entry, about 30 minutes. 15-minute walk from the Intrepid. Parts may be netted or closed.","tix"],
@@ -244,14 +248,14 @@ const tix=[
 const todo=[
  ["Flights",1],["Renaissance Flushing (Dec 23–28)",1],["Avis rental car",1],["Fairfield Inn Niagara (Dec 28–29)",1],
  ["CityPASS × 4, then reserve times in the app",1],
- ["Madame Tussauds (Dec 25 afternoon)",0],["Bronx Zoo Holiday Lights (Dec 26)",0],["Intrepid (Dec 27, 10 AM)",0],
+ ["Madame Tussauds (Dec 24 afternoon)",0],["Bronx Zoo Holiday Lights (Dec 26)",0],["Intrepid (Dec 27, 10 AM)",0],
  ["Vessel (Dec 27, 12:30 PM)",0],["SUMMIT One Vanderbilt (Dec 27, 4:00 PM)",0],["Christmas Day meal reservation",0]
 ];
 const calls=[
  "Renaissance: does the LaGuardia shuttle run around midnight on Dec 23? Where does it pick up?",
  "Fairfield: can we park and leave bags from ~11:30 AM on Dec 28? Express checkout at 4:30 AM?",
  "Avis: does our own car insurance or credit card cover rentals? Tolls are billed to the card afterward.",
- "CityPASS app: reserve Statue (Dec 24 first ferry), 9/11 (Dec 24 ~2 PM), Top of the Rock (Dec 24 evening), Empire State (Dec 25 night), Harbor Lights (Dec 27, 7 PM)."
+ "CityPASS app: Statue (Dec 26 first ferry), 9/11 (Dec 24 ~10 AM), Top of the Rock (Dec 25 ~3:30 PM), Empire State (Dec 25 night), Harbor Lights (Dec 27, 7 PM). Move any that were booked for the old dates."
 ];
 const tips=[
  "<strong>Cold:</strong> near or below freezing in New York, colder at Niagara. Hats, gloves, warm layers, waterproof boots.",
