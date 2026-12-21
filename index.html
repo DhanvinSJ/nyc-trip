@@ -126,6 +126,48 @@ table{font-size:13px}th,td{padding:7px 5px}
 
   <div id="days"></div>
 
+  <section class="sec" id="food">
+    <h2>Where to eat: the NY must-eats</h2>
+    <p style="color:var(--soft);margin:-4px 0 16px;max-width:70ch">The three things you can only really get here: a NY slice, a hand-rolled bagel with lox, and Katz's pastrami. Check Google Maps the day before for holiday hours.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>What to eat</th><th>Where</th><th>Notes</th></tr></thead><tbody>
+      <tr><td data-l="Eat"><strong>Classic NY slice</strong></td><td data-l="Where">Joe's Pizza: 7 Carmine St, 1435 Broadway (40th St), 124 Fulton St</td><td data-l="Notes">The textbook cheese slice, since 1975. Fulton St is next to the 9/11 Museum.</td></tr>
+      <tr><td data-l="Eat"><strong>Best slice right now</strong></td><td data-l="Where">L'Industrie (West Village / Williamsburg)</td><td data-l="Notes">Often called the city's most consistent slice. Get the burrata slice.</td></tr>
+      <tr><td data-l="Eat"><strong>Coal-oven pizza by the Brooklyn Bridge</strong></td><td data-l="Where">Juliana's, 19 Old Fulton St, DUMBO</td><td data-l="Notes">By pizza legend Patsy Grimaldi. No reservations, expect a line.</td></tr>
+      <tr><td data-l="Eat"><strong>Square "upside-down" slice</strong></td><td data-l="Where">L&amp;B Spumoni Gardens, DUMBO branch</td><td data-l="Notes">Sauce on top of the cheese. A Brooklyn rite of passage.</td></tr>
+      <tr><td data-l="Eat"><strong>Pastrami on rye</strong></td><td data-l="Where">Katz's Delicatessen, 205 E Houston St</td><td data-l="Notes">Since 1888. No reservations. Open on Christmas.</td></tr>
+      <tr><td data-l="Eat"><strong>Bagel + lox</strong></td><td data-l="Where">Ess-a-Bagel: 831 3rd Ave, 108 W 32nd St, 115 Broadway</td><td data-l="Notes">Won Best Bagel at the 2026 New York BagelFest. 115 Broadway is near 9/11.</td></tr>
+      <tr><td data-l="Eat"><strong>Sit-down bagel brunch</strong></td><td data-l="Where">Russ &amp; Daughters Cafe, 127 Orchard St</td><td data-l="Notes">Michelin Bib Gourmand. Babka French toast, salmon eggs Benedict. Book on Resy.</td></tr>
+      <tr><td data-l="Eat"><strong>Chicken &amp; rice cart</strong></td><td data-l="Where">The Halal Guys, 53rd St &amp; 6th Ave</td><td data-l="Notes">2 blocks from Rockefeller Center. Cart across the street opens ~noon; the original runs at night. Extra white sauce.</td></tr>
+      <tr><td data-l="Eat"><strong>NY cheesecake</strong></td><td data-l="Where">Junior's, Times Square</td><td data-l="Notes">The classic, right by Madame Tussauds.</td></tr>
+      <tr><td data-l="Eat"><strong>Giant cookie</strong></td><td data-l="Where">Levain Bakery, 167 W 74th St</td><td data-l="Notes">The 6-oz chocolate chip walnut cookie. Near Central Park.</td></tr>
+      <tr><td data-l="Eat"><strong>Classic steakhouse</strong></td><td data-l="Where">Keens Steakhouse, 72 W 36th St</td><td data-l="Notes">Since 1885, famous mutton chop. Closed Christmas Day. Reserve.</td></tr>
+    </tbody></table></div>
+
+    <div class="two" style="margin-top:28px">
+      <div>
+        <h3 style="font-size:24px;margin-bottom:6px">Near the hotel: Flushing</h3>
+        <p style="color:var(--soft);margin:0 0 8px">One of the best Chinese food neighbourhoods in the US. Great for dinner any night, especially Christmas.</p>
+        <ul class="plain">
+          <li><strong>New World Mall food court</strong>, 136-20 Roosevelt Ave: huge basement food court.</li>
+          <li><strong>Nan Xiang Xiao Long Bao</strong>, 38-12 Prince St: soup dumplings (pork and crab).</li>
+          <li><strong>White Bear</strong>, 135-02 Roosevelt Ave: No. 6, wontons in chili oil.</li>
+          <li><strong>Xi'an Famous Foods</strong>, Main St: spicy hand-pulled noodles, cumin lamb burger. Started in Flushing in 2005.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:24px;margin-bottom:6px">Matched to our days</h3>
+        <div class="scroll"><table><tbody>
+          <tr><td><strong>Dec 24</strong></td><td>Ess-a-Bagel 115 Broadway → Joe's Pizza Fulton St (both near 9/11) → Junior's by Madame Tussauds → dinner at Keens or Katz's</td></tr>
+          <tr><td><strong>Dec 25</strong></td><td>Russ &amp; Daughters Cafe brunch or Katz's → Levain cookie → Halal Guys → dinner in Flushing</td></tr>
+          <tr><td><strong>Dec 26</strong></td><td>Juliana's or L&amp;B in DUMBO after the bridge walk</td></tr>
+          <tr><td><strong>Dec 27</strong></td><td>Chelsea Market, or a 15-min walk to L'Industrie West Village</td></tr>
+          <tr><td><strong>Any night</strong></td><td>Flushing: New World Mall, Nan Xiang, White Bear</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:18px"><strong>Book now:</strong> Keens (212-947-3636, Dec 24 dinner) and Russ &amp; Daughters Cafe on Resy (Dec 25 brunch). About 70% of restaurants close on Christmas; Katz's and Flushing are the safest walk-ins. Skip the Grand Central Oyster Bar (closed weekends) and Peter Luger (books up weeks ahead).</div>
+  </section>
+
   <section class="sec" id="bookings">
     <h2>Bookings</h2>
     <div class="scroll"><table class="stack"><thead><tr><th>What</th><th>Details</th><th>Dates</th><th class="n">Cost</th></tr></thead><tbody id="booktable"></tbody></table></div>
@@ -249,7 +291,7 @@ const todo=[
  ["Flights",1],["Renaissance Flushing (Dec 23–28)",1],["Avis rental car",1],["Fairfield Inn Niagara (Dec 28–29)",1],
  ["CityPASS × 4, then reserve times in the app",1],
  ["Madame Tussauds (Dec 24 afternoon)",0],["Bronx Zoo Holiday Lights (Dec 26)",0],["Intrepid (Dec 27, 10 AM)",0],
- ["Vessel (Dec 27, 12:30 PM)",0],["SUMMIT One Vanderbilt (Dec 27, 4:00 PM)",0],["Christmas Day meal reservation",0]
+ ["Vessel (Dec 27, 12:30 PM)",0],["SUMMIT One Vanderbilt (Dec 27, 4:00 PM)",0],["Keens Steakhouse (Dec 24 dinner)",0],["Russ & Daughters Cafe brunch (Dec 25)",0]
 ];
 const calls=[
  "Renaissance: does the LaGuardia shuttle run around midnight on Dec 23? Where does it pick up?",
@@ -268,7 +310,7 @@ const tips=[
 const tagName={pass:"CityPASS",tix:"Ticket",free:"Free",drive:"Travel",go:""};
 
 document.getElementById("facts").innerHTML=facts.map(f=>`<div class="fact"><small>${f[0]}</small><strong>${f[1]}</strong><em>${f[2]}</em></div>`).join("");
-document.getElementById("nav").innerHTML=days.map(d=>`<a href="#${d.id}">Dec ${d.d} <span>${d.w}</span></a>`).join("")+`<a href="#bookings">Bookings</a><a href="#tickets">Tickets</a><a href="#todo">To do</a>`;
+document.getElementById("nav").innerHTML=days.map(d=>`<a href="#${d.id}">Dec ${d.d} <span>${d.w}</span></a>`).join("")+`<a href="#food">Food</a><a href="#bookings">Bookings</a><a href="#tickets">Tickets</a><a href="#todo">To do</a>`;
 document.getElementById("days").innerHTML=days.map(d=>`<section class="day" id="${d.id}">
  <div class="dayhead"><div class="date"><small>${d.w} Dec</small>${d.d}</div><div><h2>${d.title}</h2><p>${d.sub}</p></div></div>
  <ol class="stops">${d.stops.map(s=>`<li class="stop c-${s[3]}"><div class="t">${s[0]}</div><div class="dot"></div><div><h3>${s[1]}${tagName[s[3]]?`<span class="tag">${tagName[s[3]]}</span>`:""}</h3>${s[2]?`<p>${s[2]}</p>`:""}</div></li>`).join("")}</ol>
